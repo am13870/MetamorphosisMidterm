@@ -1,0 +1,14 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: black;       /* makes the background under the game black */
+  display: flex;                 /* centers the canvas both vertically & horizontally */
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  display: block;
+}
